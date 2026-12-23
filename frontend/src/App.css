@@ -1,14 +1,35 @@
-body {
-  background: #f7f7f7;
-}
 
+/* Product image size */
 .product-image {
-  height: 190px;
-  object-fit: cover;
+  height: 200px;
+  object-fit: contain;
+  padding: 10px;
 }
 
-.cart-image {
-  width: 100%;
-  height: 75px;
-  object-fit: cover;
+/* Product cards */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Product card hover effect */
+.card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s ease;
+}
+
+/* Main page */
+body {
+  background-color: #f8f9fa;
+}
+
+/* Navbar links */
+.nav-link {
+  margin-left: 10px;
+}
+
+/* Product details image */
+.img-fluid {
+  max-height: 450px;
+  object-fit: contain;
 }
